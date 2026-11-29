@@ -1,3 +1,5 @@
+> **Nota:** análise complementar da fase 1 (grade de 360 experimentos, 5 folds). Os resultados finais do projeto (1.620 experimentos de pré-processamento, 10 folds) estão no relatório e em `results/preproc/`.
+
 # Análise de codificação e balanceamento
 
 Esta análise compara as escolhas do modelo principal com alternativas experimentais. A pipeline principal não foi alterada.

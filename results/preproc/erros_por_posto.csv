@@ -1,0 +1,285 @@
+Código,Posto,real,anos,erros,taxa_erro,mais_previsto
+267,São Lourenço da Mata (Tapacurá),Metropolitana,16,16,1.0,Mata
+77,Tacaratu (Sítio Gameleira),São Francisco,15,15,1.0,Agreste
+1050,Bonito (Mata da Chuva),Agreste,5,5,1.0,Mata
+409,Itambé - PCD,Mata,3,3,1.0,Agreste
+513,Tacaratu - PCD,São Francisco,3,3,1.0,Agreste
+167,Dormentes (Lagoas),São Francisco,1,1,1.0,Sertão
+242,Santa Maria da Boa Vista (Urimamã),São Francisco,1,1,1.0,Sertão
+255,Floresta (Fazenda Santa Paula),São Francisco,1,1,1.0,Sertão
+561,Rio Formoso (Campo Novo),Mata,1,1,1.0,Agreste
+584,Araripina (Gergelim),Sertão,1,1,1.0,São Francisco
+127,Pombos,Mata,14,13,0.929,Agreste
+16,Arcoverde (INMET),Sertão,16,14,0.875,Agreste
+525,Quipapá,Mata,16,14,0.875,Agreste
+231,Arcoverde - PCD,Sertão,8,7,0.875,Agreste
+459,Barra de Guabiraba,Agreste,13,11,0.846,Mata
+478,Manari,Sertão,13,11,0.846,Agreste
+474,Lagoa de Itaenga (Barragem de Carpina),Mata,16,13,0.812,Agreste
+367,Jatobá,São Francisco,15,12,0.8,Sertão
+111,Sirinhaém,Mata,14,11,0.786,Metropolitana
+314,Barreiros - PCD,Mata,13,10,0.769,Metropolitana
+271,São Vicente Férrer,Agreste,16,12,0.75,Mata
+288,Carnaubeira da Penha,São Francisco,12,9,0.75,Sertão
+590,Exu - PCD,Sertão,4,3,0.75,Agreste
+487,Goiana - PCD,Mata,13,9,0.692,Mata
+407,São José do Egito - PCD,Sertão,9,6,0.667,Agreste
+401,Sertânia (Albuquerque Né),Sertão,3,2,0.667,Sertão
+585,Santa Cruz da Baixa Verde - PCD,Sertão,3,2,0.667,Agreste
+586,Santa Filomena - PCD,Sertão,3,2,0.667,São Francisco
+22,Correntes,Agreste,16,10,0.625,Mata
+26,Vitória de Santo Antão (IPA),Mata,16,10,0.625,Agreste
+33,Inajá (CHESF),Sertão,16,10,0.625,Sertão
+309,Araçoiaba (Granja Cristo Redentor),Metropolitana,13,8,0.615,Mata
+179,Terra Nova,São Francisco,12,7,0.583,Sertão
+110,São José da Coroa Grande,Mata,14,8,0.571,Metropolitana
+182,Triunfo,Sertão,16,9,0.562,Sertão
+464,Bonito,Agreste,9,5,0.556,Mata
+49,Petrolândia,São Francisco,13,7,0.538,São Francisco
+105,Amaraji,Mata,13,7,0.538,Metropolitana
+133,Machados,Agreste,13,7,0.538,Mata
+136,Glória do Goitá,Mata,13,7,0.538,Agreste
+7,Cabrobó,São Francisco,15,8,0.533,Sertão
+32,Floresta (CHESF),São Francisco,15,8,0.533,São Francisco
+172,Parnamirim,Sertão,15,8,0.533,Sertão
+34,Belém de São Francisco (Ibó - CHESF),São Francisco,16,8,0.5,Sertão
+294,Igarassu (Usina São José),Metropolitana,16,8,0.5,Mata
+106,Barreiros,Mata,12,6,0.5,Mata
+68,Brejo da Madre de Deus,Agreste,10,5,0.5,Agreste
+120,Jatauba,Agreste,10,5,0.5,Agreste
+602,Ipojuca (Suape) - PCD,Metropolitana,10,5,0.5,Mata
+320,São José do Egito (Faz. Riacho Fundo),Sertão,2,1,0.5,Sertão
+415,Goiana (Usina Maravilha),Mata,2,1,0.5,Mata
+587,Cedro - PCD,Sertão,2,1,0.5,Sertão
+1,Afrânio,São Francisco,15,7,0.467,São Francisco
+148,Iguaraci,Sertão,15,7,0.467,Sertão
+83,Trindade,Sertão,13,6,0.462,Sertão
+152,Venturosa,Agreste,13,6,0.462,Agreste
+205,Moreno,Metropolitana,13,6,0.462,Metropolitana
+316,Maraial,Mata,13,6,0.462,Mata
+28,Goiana (Itapirema - IPA),Mata,16,7,0.438,Mata
+108,Primavera,Mata,16,7,0.438,Mata
+178,Floresta (IPA),São Francisco,16,7,0.438,São Francisco
+208,Pedra (São Pedro do Cordeiro),Agreste,16,7,0.438,Agreste
+269,Igarassu (Bar.Catucá),Metropolitana,16,7,0.438,Metropolitana
+488,Vitória de Santo Antão - PCD,Mata,16,7,0.438,Mata
+6,Santa Maria da Boa Vista,São Francisco,12,5,0.417,São Francisco
+35,Belém de São Francisco (CHESF),São Francisco,15,6,0.4,São Francisco
+175,Ouricuri,Sertão,10,4,0.4,Sertão
+239,Petrolina - PCD,São Francisco,10,4,0.4,São Francisco
+463,Orobó,Agreste,13,5,0.385,Agreste
+486,São Bento do Una - PCD,Agreste,13,5,0.385,Agreste
+93,Betânia,Sertão,16,6,0.375,Sertão
+188,São Benedito do Sul,Mata,16,6,0.375,Mata
+290,Afogados da Ingazeira,Sertão,16,6,0.375,Sertão
+348,Salgueiro - PCD,Sertão,16,6,0.375,Sertão
+90,Granito,Sertão,8,3,0.375,Sertão
+337,Sertânia - PCD,Sertão,8,3,0.375,Sertão
+397,Floresta - PCD,São Francisco,11,4,0.364,São Francisco
+63,Itacuruba,São Francisco,14,5,0.357,São Francisco
+282,Camocim de São Felix,Agreste,14,5,0.357,Agreste
+529,Tuparetama (Fazenda Riacho),Sertão,14,5,0.357,Sertão
+155,Itapetim,Sertão,15,5,0.333,Sertão
+113,Brejo da Madre de Deus (Fazenda Nova),Agreste,12,4,0.333,Agreste
+117,Chã Grande,Mata,12,4,0.333,Mata
+159,Dormentes,São Francisco,12,4,0.333,São Francisco
+190,Serrita (Santa Rosa),Sertão,6,2,0.333,Sertão
+243,Sertânia (Cedoca),Sertão,6,2,0.333,Sertão
+143,Sertânia (Moderna),Sertão,3,1,0.333,Sertão
+376,Palmares - PCD,Mata,3,1,0.333,Mata
+542,Pombos - PCD,Mata,3,1,0.333,Mata
+549,Afogados da Ingazeira - PCD,Sertão,3,1,0.333,Sertão
+9,Belém de São Francisco (IPA),São Francisco,16,5,0.312,São Francisco
+471,Santa Terezinha,Sertão,16,5,0.312,Sertão
+510,Tamandaré,Mata,16,5,0.312,Mata
+523,João Alfredo,Agreste,16,5,0.312,Agreste
+31,Lagoa Grande (IPA),São Francisco,13,4,0.308,São Francisco
+94,Macaparana,Mata,13,4,0.308,Mata
+147,Custódia,Sertão,13,4,0.308,Sertão
+204,Lagoa do Carro,Mata,13,4,0.308,Mata
+224,Carpina - PCD,Mata,13,4,0.308,Mata
+373,Ouricuri - PCD,Sertão,13,4,0.308,Sertão
+443,Brejão - PCD,Agreste,13,4,0.308,Agreste
+508,Jaqueira,Mata,13,4,0.308,Mata
+88,Santa Filomena,Sertão,10,3,0.3,Sertão
+53,Canhotinho,Agreste,14,4,0.286,Agreste
+527,Catende,Mata,14,4,0.286,Mata
+485,Serra Talhada - PCD,Sertão,11,3,0.273,Sertão
+225,Araripina - PCD,Sertão,15,4,0.267,Sertão
+92,São José do Egito (Faz. Muquén),Sertão,16,4,0.25,Sertão
+98,Paudalho,Mata,16,4,0.25,Mata
+102,Rio Formoso (Usina Cucaú),Mata,16,4,0.25,Mata
+185,Sertânia,Sertão,16,4,0.25,Sertão
+187,Santa Maria da Boa Vista (CHESF),São Francisco,16,4,0.25,São Francisco
+336,Santa Cruz da Baixa Verde,Sertão,16,4,0.25,Sertão
+408,Paudalho (Barragem de Goitá),Mata,16,4,0.25,Mata
+457,Ferreiros,Mata,16,4,0.25,Mata
+524,Itamaracá,Metropolitana,16,4,0.25,Metropolitana
+530,Belém de Maria,Mata,16,4,0.25,Mata
+301,Cabo,Metropolitana,8,2,0.25,Metropolitana
+369,Afrânio - PCD,São Francisco,8,2,0.25,São Francisco
+378,Recife (Santo Amaro),Metropolitana,4,1,0.25,Metropolitana
+589,Taquaritinga do Norte - PCD,Agreste,4,1,0.25,Agreste
+76,Poção,Agreste,13,3,0.231,Agreste
+109,Ribeirão (Fazenda Capri),Mata,13,3,0.231,Mata
+134,Vicência,Mata,13,3,0.231,Mata
+137,Limoeiro,Agreste,13,3,0.231,Agreste
+164,Santa Cruz da Venerada,Sertão,13,3,0.231,Sertão
+184,Carnaíba,Sertão,13,3,0.231,Sertão
+452,Escada,Mata,13,3,0.231,Mata
+70,Toritama,Agreste,14,3,0.214,Agreste
+12,Serra Talhada (IPA),Sertão,15,3,0.2,Sertão
+14,Ibimirim (IPA),Sertão,15,3,0.2,Sertão
+81,Moreilândia,Sertão,15,3,0.2,Sertão
+469,Bonito (Fazenda Vila Bela),Agreste,15,3,0.2,Agreste
+514,Camutanga,Mata,15,3,0.2,Mata
+64,Itaiba,Agreste,10,2,0.2,Agreste
+169,Orocó,São Francisco,10,2,0.2,São Francisco
+331,Serrita,Sertão,10,2,0.2,Sertão
+606,Cupira - PCD,Agreste,10,2,0.2,Agreste
+489,Ibimirim - PCD,Sertão,5,1,0.2,Sertão
+3,Araripina,Sertão,16,3,0.188,Sertão
+27,Itambé (IPA),Mata,16,3,0.188,Mata
+50,Bodocó,Sertão,16,3,0.188,Sertão
+80,Água Preta,Mata,16,3,0.188,Mata
+114,Sanharó,Agreste,16,3,0.188,Agreste
+183,Flores,Sertão,16,3,0.188,Sertão
+198,Abreu e Lima,Metropolitana,16,3,0.188,Metropolitana
+207,Iati,Agreste,16,3,0.188,Agreste
+238,Quixaba,Sertão,16,3,0.188,Sertão
+265,Recife (Alto da Brasileira),Metropolitana,16,3,0.188,Metropolitana
+357,Solidão,Sertão,16,3,0.188,Sertão
+387,Ipojuca,Metropolitana,16,3,0.188,Metropolitana
+393,Gameleira,Mata,16,3,0.188,Mata
+520,Itapissuma,Metropolitana,16,3,0.188,Metropolitana
+11,São José do Belmonte,Sertão,11,2,0.182,Sertão
+515,Tracunhaém,Mata,11,2,0.182,Mata
+72,Taquaritinga do Norte,Agreste,12,2,0.167,Agreste
+145,Buíque,Agreste,12,2,0.167,Agreste
+273,Ingazeira,Sertão,12,2,0.167,Sertão
+512,Palmeirina,Agreste,12,2,0.167,Agreste
+257,Belém de São Francisco - PCD,São Francisco,6,1,0.167,São Francisco
+96,Buenos Aires,Mata,13,2,0.154,Mata
+122,São Caetano,Agreste,13,2,0.154,Agreste
+135,Feira Nova,Agreste,13,2,0.154,Agreste
+140,Alagoinha,Agreste,13,2,0.154,Agreste
+141,Tupanatinga,Agreste,13,2,0.154,Agreste
+153,Saloá,Agreste,13,2,0.154,Agreste
+482,Jupi,Agreste,13,2,0.154,Agreste
+483,Lagoa do Ouro,Agreste,13,2,0.154,Agreste
+4,Petrolina,São Francisco,14,2,0.143,São Francisco
+603,Cabo (Pirapama),Metropolitana,14,2,0.143,Metropolitana
+202,Jaboatão dos Guararapes,Metropolitana,7,1,0.143,Metropolitana
+484,Caruaru - PCD,Agreste,7,1,0.143,Agreste
+84,Ipubi,Sertão,15,2,0.133,Sertão
+8,Salgueiro,Sertão,16,2,0.125,Sertão
+18,Pesqueira,Agreste,16,2,0.125,Agreste
+21,São Bento do Una (IPA),Agreste,16,2,0.125,Agreste
+52,Angelim,Agreste,16,2,0.125,Agreste
+61,Petrolina (INMET),São Francisco,16,2,0.125,São Francisco
+86,Santa Cruz do Capibaribe,Agreste,16,2,0.125,Agreste
+91,Calumbi,Sertão,16,2,0.125,Sertão
+95,Carpina (Est. Exp. de Cana-de-Açúcar),Mata,16,2,0.125,Mata
+139,Bom Jardim,Agreste,16,2,0.125,Agreste
+218,Frei Miguelinho (IPA),Agreste,16,2,0.125,Agreste
+293,Brejão (IPA),Agreste,16,2,0.125,Agreste
+490,Cabo (Barragem de Gurjaú),Metropolitana,16,2,0.125,Metropolitana
+491,Cabo (Barragem de Suape),Metropolitana,16,2,0.125,Metropolitana
+543,Ribeirão,Mata,16,2,0.125,Mata
+550,Exu (IPA),Sertão,16,2,0.125,Sertão
+196,Recife (Codecipe / Santo Amaro),Metropolitana,9,1,0.111,Metropolitana
+437,Vertentes - PCD,Agreste,9,1,0.111,Agreste
+151,Tuparetama,Sertão,11,1,0.091,Sertão
+30,Recife (Várzea),Metropolitana,12,1,0.083,Metropolitana
+604,Jaboatão (Cidade da Copa) - PCD,Metropolitana,12,1,0.083,Metropolitana
+54,Mirandiba,Sertão,13,1,0.077,Sertão
+58,Gravatá,Agreste,13,1,0.077,Agreste
+66,Aliança,Mata,13,1,0.077,Mata
+67,Bezerros,Agreste,13,1,0.077,Agreste
+74,Tabira,Sertão,13,1,0.077,Sertão
+82,Cedro,Sertão,13,1,0.077,Sertão
+101,Itaquitinga,Mata,13,1,0.077,Mata
+115,Agrestina,Agreste,13,1,0.077,Agreste
+121,Panelas,Agreste,13,1,0.077,Agreste
+123,São Joaquim do Monte,Agreste,13,1,0.077,Agreste
+126,Jurema,Agreste,13,1,0.077,Agreste
+131,Condado,Mata,13,1,0.077,Mata
+438,Tacaimbó,Agreste,13,1,0.077,Agreste
+453,Terezinha,Agreste,13,1,0.077,Agreste
+552,Xexéu (Engenho Bom Mirar),Mata,13,1,0.077,Mata
+103,Cortês,Mata,14,1,0.071,Mata
+286,Caetés,Agreste,14,1,0.071,Agreste
+522,Chã de Alegria,Mata,14,1,0.071,Mata
+99,Timbaúba,Mata,15,1,0.067,Mata
+285,Joaquim Nabuco,Mata,15,1,0.067,Mata
+17,Bom Conselho (IPA),Agreste,16,1,0.062,Agreste
+20,Belo Jardim,Agreste,16,1,0.062,Agreste
+25,Palmares,Mata,16,1,0.062,Mata
+56,Riacho das Almas,Agreste,16,1,0.062,Agreste
+78,Águas Belas,Agreste,16,1,0.062,Agreste
+97,Nazaré da Mata,Mata,16,1,0.062,Mata
+138,Passira,Agreste,16,1,0.062,Agreste
+201,Camaragibe,Metropolitana,16,1,0.062,Metropolitana
+211,Caruaru,Agreste,16,1,0.062,Agreste
+279,Calçados,Agreste,16,1,0.062,Agreste
+287,Capoeiras,Agreste,16,1,0.062,Agreste
+374,Belo Jardim (Açude Bituri),Agreste,16,1,0.062,Agreste
+551,Olinda (Academia Santa Gertrudes),Metropolitana,16,1,0.062,Metropolitana
+13,Serra Talhada,Sertão,16,0,0.0,Sertão
+19,Garanhuns,Agreste,16,0,0.0,Agreste
+24,Caruaru (IPA),Agreste,16,0,0.0,Agreste
+100,Igarassu,Metropolitana,16,0,0.0,Metropolitana
+125,Cachoeirinha,Agreste,16,0,0.0,Agreste
+157,Jucati,Agreste,16,0,0.0,Agreste
+203,Surubim,Agreste,16,0,0.0,Agreste
+262,Vertentes (IPA),Agreste,16,0,0.0,Agreste
+268,Jaboatão dos Guararapes (Bar.Duas Unas),Metropolitana,16,0,0.0,Metropolitana
+277,Vertente do Lério,Agreste,16,0,0.0,Agreste
+451,Paulista,Metropolitana,16,0,0.0,Metropolitana
+281,São João,Agreste,15,0,0.0,Agreste
+473,Brejinho,Sertão,15,0,0.0,Sertão
+79,Lagoa dos Gatos,Agreste,13,0,0.0,Agreste
+116,Altinho,Agreste,13,0,0.0,Agreste
+118,Cupira,Agreste,13,0,0.0,Agreste
+119,Ibirajuba,Agreste,13,0,0.0,Agreste
+124,Sairé,Agreste,13,0,0.0,Agreste
+128,Lajedo,Agreste,13,0,0.0,Agreste
+144,Cumaru,Agreste,13,0,0.0,Agreste
+154,Paranatama,Agreste,13,0,0.0,Agreste
+181,Verdejante,Sertão,13,0,0.0,Sertão
+276,Santa Maria do Cambuca,Agreste,13,0,0.0,Agreste
+302,Casinhas,Agreste,13,0,0.0,Agreste
+353,Salgadinho,Agreste,13,0,0.0,Agreste
+199,Olinda,Metropolitana,12,0,0.0,Metropolitana
+379,Serra Talhada (Açude Cachoeira),Sertão,11,0,0.0,Sertão
+607,Águas Belas - PCD,Agreste,11,0,0.0,Agreste
+40,São José do Egito (IPA),Sertão,10,0,0.0,Sertão
+209,Olinda (Alto da Bondade),Metropolitana,7,0,0.0,Metropolitana
+536,Santa Maria da Boa Vista - PCD,São Francisco,7,0,0.0,São Francisco
+180,Serrita (Cartório),Sertão,5,0,0.0,Sertão
+2,Araripina (IPA),Sertão,3,0,0.0,Sertão
+344,Recife (Lamepe/Itep),Metropolitana,3,0,0.0,Metropolitana
+392,Maraial (Usina São Luis),Mata,3,0,0.0,Mata
+460,Bom Conselho - PCD,Agreste,3,0,0.0,Agreste
+480,Recife - PCD,Metropolitana,3,0,0.0,Metropolitana
+532,Itaiba - PCD,Agreste,3,0,0.0,Agreste
+540,Caruaru (Olho D´agua do Felix) - PCD,Agreste,3,0,0.0,Agreste
+284,Catende (Usina Catende),Mata,2,0,0.0,Mata
+364,Sertânia (Pernambuquinho),Sertão,2,0,0.0,Sertão
+377,Afogados da Ingazeira (Açude Brotas),Sertão,2,0,0.0,Sertão
+519,Maraial,Mata,2,0,0.0,Mata
+547,Taquaritinga do Norte (Ass. do Monteiro),Agreste,2,0,0.0,Agreste
+575,Araripina (Centro),Sertão,2,0,0.0,Sertão
+223,Belo Jardim (Serra do Vento),Agreste,1,0,0.0,Agreste
+226,Salgueiro (Açude Boa Vista),Sertão,1,0,0.0,Sertão
+260,Santa Filomena (Campo Santo),Sertão,1,0,0.0,Sertão
+462,Serra Talhada (Açude Jazigo),Sertão,1,0,0.0,Sertão
+468,Ibimirim (Poço da Cruz),Sertão,1,0,0.0,Sertão
+521,Lagoa de Itaenga (Sítio Imbé),Mata,1,0,0.0,Mata
+528,Ingazeira (Sítio Macambira),Sertão,1,0,0.0,Sertão
+545,Taquaritinga do Norte (Sítio Cardoso),Agreste,1,0,0.0,Agreste
+546,Taquaritinga do Norte (Sítio Barauna),Agreste,1,0,0.0,Agreste
+548,Taquaritinga do Norte (Sítio Boa Vista),Agreste,1,0,0.0,Agreste
+580,Araripina (Morais),Sertão,1,0,0.0,Sertão
+583,Araripina (Rancharia),Sertão,1,0,0.0,Sertão
+599,Escada,Mata,1,0,0.0,Mata

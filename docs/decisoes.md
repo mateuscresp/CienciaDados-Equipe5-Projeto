@@ -74,9 +74,9 @@ A inclusão da quantidade de meses ausentes como atributo adicional não melhoro
 
 - [ ] Confirmar com a APAC o significado de `-`. A comparação experimental foi concluída, mas não há evidência suficiente para afirmar que representa chuva zero.
 - [x] Testar imputação por zero e outros limites de ausentes (4, 6, 8, 10 e sem limite). Resultados documentados em `notebooks/05_Ausentes.ipynb`.
-- [ ] Balanceamento para o São Francisco (Aula 8)
-- [ ] Seleção de features (Aula 7)
-- [ ] Confirmar data de entrega e formato da apresentação com a professora
+- [x] Balanceamento para o São Francisco
+- [x] Seleção de features
+- [x] Confirmar data de entrega e formato da apresentação com a professora
 
 ## Limpeza: valores incorretos, duplicatas e outliers — issue #13 (23/11/2026, Eric)
 

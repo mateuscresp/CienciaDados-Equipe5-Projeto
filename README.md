@@ -79,7 +79,7 @@ Os 10 melhores experimentos ficam entre 0,688 e 0,707 de F1 macro, dentro do des
 
 | Técnica | F1 macro | Leitura |
 |---|---|---|
-| Sem limite de meses vazios | 0,565 (melhor desse grupo) | Maior efeito: linhas quase vazias prejudicam |
+| Sem limite de meses vazios | 0,565 (melhor entre as combinações sem limite; 0,550 com as outras escolhas iguais à melhor) | Maior efeito: linhas quase vazias prejudicam |
 | Imputação por mediana / KNNImputer | 0,667 / 0,685 | O zero é melhor; o KNNImputer é ~6× mais lento |
 | Z-score / Min-Max | 0,700 / 0,694 | Praticamente sem efeito (atributos já em mm) |
 | Seleção: importância / top-50% / correlação / top-25% | 0,689 / 0,639 / 0,621 / 0,501 | Piora: todos os meses carregam informação |

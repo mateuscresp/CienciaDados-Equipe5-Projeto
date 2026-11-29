@@ -1,3 +1,4 @@
+Texto da fase 1; números superados pelos resultados finais (ver README)
 # Issue #6 — Conclusões para relatório e slides
 
 **Origem:** `results/experimentos_knn.csv` (360 linhas) e EDA do CSV da APAC. **Atenção:** o CSV de experimentos foi gerado antes das seis correções de rótulos da Issue #4; esses resultados precisam ser recalculados para representar o modelo atualizado.

@@ -39,7 +39,7 @@ No Google Colab, use as mesmas linhas com `!` na frente (`!git clone ...`, `%cd 
 - Etapas separadas: `--etapa grade` (só os experimentos) e `--etapa melhor` (só as figuras, a partir do CSV já gerado).
 - Análises complementares (baseline, testes de significância e erros por posto, rápido): `python src/analise_extras.py`.
 
-**Notebook de reprodução (Google Colab):** `notebooks/00_Projeto_Final_Colab.ipynb` clona este repositório, instala as dependências, mostra a tabela dos experimentos, a ROC e a matriz de confusão média, e tem uma célula opcional com o teste rápido. Link do Colab: _(https://colab.research.google.com/drive/14HATuwi9NubYB1qXKQJnFKg7exLdL12d)_.
+**Notebook de reprodução (Google Colab):** `notebooks/00_Projeto_Final_Colab.ipynb` clona este repositório, instala as dependências, mostra a tabela dos experimentos, a ROC e a matriz de confusão média, e tem uma célula opcional com o teste rápido. Link do Colab: [Abrir no Colab](https://colab.research.google.com/github/mateuscresp/CienciaDados-Equipe5-Projeto/blob/main/notebooks/00_Projeto_Final_Colab.ipynb)
 
 ## Protocolo experimental
 
